@@ -168,7 +168,7 @@ export const projects: Project[] = [
         hashtags: ["dataviz", "design", "dataart", "personalproject"],
         link: "",
         desc_short: "A series of hand-drawn data visualizations inspired by Giorgia Lupi and Stefanie Posavec's Dear Data project",
-        desc_long: ["I'm in a long distance friendship with my data bestie between London and California. I met Guk in a master's program for Urban Spatial Data Science at University College London. We both struggle with creative blocks and imposter syndrome, while simultaneously holding the desire to make art, specifically art at the intersection of technology and data.",
+        desc_long: ["I'm in a long distance friendship between London and California with my data bestie, Guk. I met Guk in a master's program for Urban Spatial Data Science at University College London. We both struggle with creative blocks and imposter syndrome, while simultaneously holding the desire to make art, specifically art at the intersection of technology and data.",
             "<b><i>From across the pond, how could we find a way to both stay in touch and support each others creative journeys? </i></b>",
             "We got inspired by a project called <a href='https://www.dear-data.com/theproject' target='_blank' rel='noopener noreferrer'><i>Dear Data</i></a> in which two friends, Giorgia Lupi and Stefanie Posavec, chose one thing to track each week, and visualized it by hand on a post card to be mailed to each other. We used this structure as a challenge to be less precious and perfectionist about creating and sharing work.",
         ],
