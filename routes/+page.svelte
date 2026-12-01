@@ -6,6 +6,8 @@
     import { handleNavigate } from "$lib/Helpers/helpers";
 
     let imgSrc = "/images/headshot.jpg";
+    let linkedInIconPath = "/icons/linkedin-white.png";
+    let mailIconPath = "/icons/mail-white.png";
 
 </script>
 
@@ -18,7 +20,7 @@
             </div>
             <div class="text">
                 <p>
-                    Hi, I’m Mindy. I tell vibrant, <span class="emphasize-text">human-centered, visual stories grounded in data</span> to make information engaging and accessible for all audiences, from everyday people to policymakers.  
+                    Hi, I’m Mindy. I tell vibrant, <span class="emphasize-text">human-centered, visual stories grounded in data</span> to make information <span class="emphasize-text">beautiful</span> and <span class="emphasize-text">accessible</span>.  
                 </p>
 
                 <p>
@@ -27,11 +29,25 @@
                     <b class="tag" style="color: #F5B031;">web developer</b>, 
                     <b class="tag" style="color: #81CE3C;">educator</b>, and 
                     <b class="tag" style="color: #AB91F2;">dance artist</b>, 
-                    I see <span class="emphasize-text">data storytelling and visualization</span> as a natural intersection of my work -- a place where my technical background and eye for visual communication meet and bring to life stories that
-                        <span class="emphasize-text">inform and inspire change</span>. 
+                    I see <span class="emphasize-text">data storytelling and visualization</span> as a natural intersection of my work -- a place where my technical background, advocacy, and eye for visual communication meet and bring stories to life.
                 </p>
 
-                <p>My greatest inspirations in the field include Shirley Wu, Giorgia Lupi, Mona Chalabi, and Erin Davis.</p>
+                <!-- <p>
+                    Coming from a background in
+                    <b class="tag" style="color: #F5B031;">data science</b> & 
+                    <b class="tag" style="color: #F5B031;">web development</b>, 
+                    <b class="tag" style="color: #81CE3C;">education</b>, and 
+                    <b class="tag" style="color: #AB91F2;">movement arts</b>, 
+                    
+                    data storytelling is where the 
+                    <b class="tag" style="color: #F5B031;">analytical</b>,
+                    <b class="tag" style="color: #81CE3C;">humanitarian</b>, and 
+                    <b class="tag" style="color: #AB91F2;">artistic</b>, 
+                    sides of my brain intersect.
+                </p> -->
+
+                <p>My work explores <span class="emphasize-text">how the livelihoods of everyday people are affected by geography, policy, and culture.</span>
+                    I'm greatly inspired by Shirley Wu, Giorgia Lupi, Mona Chalabi, and Erin Davis.</p>
 
                 <h4>Jump to:</h4>
                 <div class="nav-options">
@@ -95,11 +111,20 @@
                     Still, I don't regret any part of my journey. During this period I developed so many technical and leadership skills that now empower me to create the things that matter to me. 
                     As I reshape my career as a freelancer, I'm finding that my strongest work is emerging when I weave together my skills and passions in ways that feel authentic, exciting, and balanced again.
                 </p>
-                <p>
-                    <span class="emphasize-text"><i>Let's build together!</i></span>
-                </p>
             </div>
 
+        </div>
+
+        <div class="contact">
+            <span class="emphasize-text"><i>Get in touch!</i></span>
+            <div class="icons">
+                <a href="mailto:mindylynnng@gmail.com">
+                    <img class="contactIcon" src="{resolve(mailIconPath)}" alt="linked in" width="32" height="32">
+                </a>
+                <a href="https://www.linkedin.com/in/mindylynnng/">
+                    <img class="contactIcon" src="{resolve(linkedInIconPath)}" alt="linked in" width="32" height="32">
+                </a>
+            </div>
         </div>
 
         <div class="next-nav">
@@ -346,5 +371,23 @@
         border-radius: 1rem;
         padding: 2rem;
     }
+
+    .contact {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        .icons {
+            display: flex;
+            justify-content: space-around;
+            width: 85px;
+            margin-top: 15px;
+        }
+
+        .contactIcon {
+            border-radius: 0;
+        }
+    }
+    
        
 </style>
