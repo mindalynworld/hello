@@ -1,5 +1,6 @@
 <script lang="ts" context="module">
     import * as d3 from 'd3';
+    import { base } from "$app/paths";
 
     function openNav() {
         d3.select("#sidenav").style("width", "250px");
@@ -14,9 +15,9 @@
 <main>
     <div id="sidenav" class="sidenav">
         <button class="closebtn" aria-label="close" on:click={closeNav}>❯</button>
-        <a href="/#about">About</a>
+        <a href="{base}/#about">About</a>
         <a href="projects">Porfolio</a>
-        <a href="/#resume-explorer">Resume Explorer</a>
+        <a href="{base}/#resume-explorer">Resume Explorer</a>
     </div>
 
     <button class="openbtn" aria-label="open" on:click={openNav}>
