@@ -46,8 +46,10 @@
                     sides of my brain intersect.
                 </p> -->
 
-                <p>My work explores <span class="emphasize-text">how the livelihoods of everyday people are affected by geography, policy, and culture.</span>
+                <p>My work explores <span class="emphasize-text">how the livelihoods of everyday people are affected by geography, policy, and culture</span>, and I also love playing with personal data!
                     I'm greatly inspired by Shirley Wu, Giorgia Lupi, Mona Chalabi, and Erin Davis.</p>
+
+                <p>Open to freelance and part-time work. Say hello: <a class="say-hello" href="mailto:mindylynnng@gmail.com">mindylynnng@gmail.com</a></p>
 
                 <h4>Jump to:</h4>
                 <div class="nav-options">
@@ -219,11 +221,16 @@
         .text {
             padding: 3rem;
             flex: 1;
+            font-size: 17px;
 
             @media (width <= 480px) {
                 padding: 1rem;
             }
         }
+    }
+
+    .say-hello {
+        color: var(--primary-text-color);
     }
 
     .emphasize-text {

@@ -5,6 +5,9 @@
 	import Logo from '$lib/Components/Logo.svelte';
 	import { handleNavigate } from '$lib/Helpers/helpers';
 	// import { page } from '$app/state';
+	import Sidenav, { closeNav } from "$lib/Components/Sidenav.svelte";
+	import { onMount } from "svelte";
+	import * as d3 from 'd3';
 
 	let { children } = $props();
 
@@ -18,27 +21,39 @@
 	// 	selectedOption = navigation.to?.route.id ? navigation.to?.route.id.slice(1) : "about";
 	// })
 
+	function handleClick() {
+        closeNav();
+    }
+
+    onMount(() => {
+        d3.select(".body").on("click", handleClick);
+    }); 
+
 </script>
 
 <main>
-	<div class="header" id="header"> 
-		<div class="title">
-			<button class="home-btn" aria-label="home" onclick={() => handleNavigate("home")}>
-				<Logo></Logo>
-			</button>
-			<div>
-				<p class="tagline">social impact at the intersection of data, art, & education</p>
-				<p class="contact">
-					<a href="mailto:mindylynnng@gmail.com">mindylynnng@gmail.com</a>&nbsp;//&nbsp;<a href="https://www.linkedin.com/in/mindylynnng/">LinkedIn</a>
-				</p>
+	<Sidenav></Sidenav>
+
+	<div class="body">
+		<div class="header" id="header"> 
+			<div class="title">
+				<button class="home-btn" aria-label="home" onclick={() => handleNavigate("home")}>
+					<Logo></Logo>
+				</button>
+				<div>
+					<p class="tagline">social impact at the intersection of data, art, & education</p>
+					<p class="contact">
+						<a href="mailto:mindylynnng@gmail.com">mindylynnng@gmail.com</a>&nbsp;//&nbsp;<a href="https://www.linkedin.com/in/mindylynnng/">LinkedIn</a>
+					</p>
+				</div>
 			</div>
+			<!-- <nav>
+				<ButtonGroup bind:selectedOption={selectedOption} options={pages} onClick={handleNavigate}></ButtonGroup>
+			</nav> -->
 		</div>
-		<!-- <nav>
-			<ButtonGroup bind:selectedOption={selectedOption} options={pages} onClick={handleNavigate}></ButtonGroup>
-		</nav> -->
-	</div>
 
 	{@render children()}
+	</div>
 </main>
 
 <style>
