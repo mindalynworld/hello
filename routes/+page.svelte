@@ -52,8 +52,8 @@
                 <h4>Jump to:</h4>
                 <div class="nav-options">
                     <!-- <button class="option-box" onclick={() => handleClick("resume")}>Interactive Resume Explorer</button> -->
-                    <a class="option-box" href="#resume-explorer">Interactive Resume Explorer</a>
-                    <button class="option-box" onclick={() => handleNavigate("projects#top")}>Projects</button>
+                    <a class="option-box" href="#resume-explorer">Interactive Career Timeline</a>
+                    <button class="option-box" onclick={() => handleNavigate("projects#top")}>Portfolio</button>
                     <!-- <div class="option-box">Projects</div>
                     <div class="option-box">Contact</div> -->
                 </div>
@@ -63,12 +63,12 @@
 
         <div class="resume-explorer" id="resume-explorer">
 
-            <h2 class="title">Interactive Resume Explorer</h2>
+            <h2 class="title">Interactive Career Timeline</h2>
             <!-- <p class="subtitle"><i>a visual exploration of my career over the past decade</i></p> -->
             <div class="narrative" id="timeline">
                 <p>
-                    Over the past decade, I've worn many hats. From engineering to teaching, researching to performing, these experiences sometimes felt distinct or unrelated to each other.
-                    But recently, I noticed some common threads. 
+                    Throughout my career, I've had the opportunity to explore different sides of my interests, from engineering to teaching, researching to performing. Sometimes these experiences felt distinct or unrelated to each other,
+                    but recently, I noticed some common threads. 
                     <span class="emphasize-text">Each experience was connected to one or more of these key themes:</span>
                 </p>
                 <p class="section-1">
@@ -82,10 +82,10 @@
                     Then, I visualized it. 
                     
                 </p>
-                <p><i>Click on items in the chart below to explore.</i></p>
             </div>
 
                 <h3 class="chart-title">Experience Timeline</h3>
+                <p class="chart-subtitle"><i>Click on items in the chart to explore.</i></p>
                 <!-- <p class="subtitle">
                     <i>Click items to read more</i>.
                 </p> -->
@@ -131,7 +131,7 @@
             <h4>Go to:</h4>
                 <div class="nav-options">
                     <a class="option-box" href="#header">Back to top</a>
-                    <button class="option-box" onclick={() => handleNavigate("projects#top")}>Projects</button>
+                    <button class="option-box" onclick={() => handleNavigate("projects#top")}>Portfolio</button>
                     <!-- <div class="option-box">Projects</div>
                     <div class="option-box">Contact</div> -->
                 </div>
@@ -303,12 +303,11 @@
         justify-content: center;
         color: var(--tertiary-text-color);
     }
-
-    /* .subtitle {
+    .chart-subtitle {
         display: flex;
         justify-content: center;
         color: var(--tertiary-text-color);
-    } */
+    }
 
     .intro-themes {
         border: solid;

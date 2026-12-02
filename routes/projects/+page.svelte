@@ -11,7 +11,7 @@
         <Button theme="contrast" border={false} label={"← back to home"} clickHandler={handleNavigate("home")}></Button>
     </div>
 
-    <h1>projects</h1>
+    <h1>portfolio</h1>
 
     <div class="card-container">
         <div class="cards">
