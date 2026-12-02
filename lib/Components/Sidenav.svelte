@@ -3,7 +3,7 @@
     import { base } from "$app/paths";
 
     function openNav() {
-        d3.select("#sidenav").style("width", "250px");
+        d3.select("#sidenav").style("width", "225px");
     }
 
     export function closeNav() {
@@ -41,7 +41,7 @@
         top: 0;
         right: 0;
         background-color: var(--menu-color);
-        box-shadow: var(--black) -1px 0px 20px;
+        box-shadow: black -1px 0px 50px;
         opacity: 0.9;
         overflow-x: hidden;
         transition: 0.5s;
