@@ -13,6 +13,8 @@
     --tech-color: #F5B031; /*  rgb(245, 176, 49) */
     --edu-color: #b7e092;  /*  rgb(183, 224, 146) */
 
+    --gradient: linear-gradient(to right bottom, var(--arts-color),  var(--tech-color), var(--edu-color))`;
+
     --client-link-color: black;
 
     --border-radius: 10px;
