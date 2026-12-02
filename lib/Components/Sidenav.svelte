@@ -15,7 +15,7 @@
 <main>
     <div id="sidenav" class="sidenav">
         <button class="closebtn" aria-label="close" on:click={closeNav}>❯</button>
-        <a href="{base}">About</a>
+        <a href="{base}/">About</a>
         <a href="projects">Porfolio</a>
         <a href="{base}/#resume-explorer">Resume Explorer</a>
     </div>
